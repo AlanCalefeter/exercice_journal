@@ -1,0 +1,11 @@
+@use '../base/typography.scss';
+
+body {
+    background-image: url('../../images/fond.webp');
+
+    margin: 0;
+}
+
+main {
+    min-height: 80vh;
+}

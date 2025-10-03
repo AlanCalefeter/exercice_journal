@@ -1,0 +1,115 @@
+@font-face {
+  font-family: "Alfa";
+  src: url("../../font/AlfaSlabOne-Regular.ttf");
+}
+button {
+  display: flex;
+  justify-content: flex-end;
+  background-color: rgb(117, 3, 3);
+  color: white;
+}
+
+.btn-triangle {
+  width: 0;
+  height: 0;
+  background-color: transparent;
+  border: 20px solid transparent;
+  border-top: 10px solid white;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.container__card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 20%;
+  height: auto;
+  background-color: #e2d8d7;
+  box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.5);
+  margin: 10px 30px 10px 30px;
+  padding: 5px;
+}
+
+.text-cadre {
+  display: flex;
+  justify-content: center;
+  background-color: red;
+  color: white;
+  margin-bottom: 20px;
+}
+
+h3 {
+  background-color: black;
+  color: white;
+  font-family: sans-serif;
+  width: 100%;
+  padding: 0%;
+  margin: 0%;
+  font-size: 27px;
+}
+
+.container__card--cadre {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+@media screen and (max-width: 1050px) {
+  .container__card {
+    width: 80%;
+  }
+}
+header img {
+  width: auto;
+  height: 20vh;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+body {
+  background-image: url("../../images/fond.webp");
+  margin: 0;
+}
+
+main {
+  min-height: 80vh;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+  color: white;
+  height: 10vh;
+}
+
+header {
+  font-family: "alfa";
+}
+
+header span {
+  background-color: black;
+  color: white;
+}
+
+.bob {
+  width: 100%;
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+h2 {
+  background-color: black;
+  color: white;
+}
+
+/*# sourceMappingURL=style.css.map */

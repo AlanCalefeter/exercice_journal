@@ -1,0 +1,19 @@
+@use '../base/variable.scss' as *;
+@use '../abstracts/mixin.scss' as *;
+@use '../base/variable.scss' as *;
+
+button {
+    display: flex;
+    justify-content: flex-end;
+    background-color: $color_4;
+    color: $secondary_color;
+}
+
+.btn-triangle {
+    width: 0;
+    height: 0;
+    background-color: transparent;
+    border: 20px solid transparent;
+    border-top: 10px solid $secondary_color;
+
+}

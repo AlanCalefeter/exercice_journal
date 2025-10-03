@@ -1,0 +1,58 @@
+@use '../base/variable.scss' as *;
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+
+    &__card {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 20%;
+        height: auto;
+        background-color: #e2d8d7;
+        box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.5);
+        margin: 10px 30px 10px 30px;
+        padding: 5px;
+    }
+
+}
+
+
+
+
+
+.text-cadre {
+    display: flex;
+    justify-content: center;
+    background-color: $third_color;
+    color: $secondary_color;
+    margin-bottom: 20px;
+}
+
+h3 {
+    background-color: $primary_color;
+    color: $secondary_color;
+    font-family: sans-serif;
+    width: 100%;
+    padding: 0%;
+    margin: 0%;
+    font-size: 27px;
+
+
+}
+
+.container__card--cadre {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+@media screen and (max-width: 1050px) {
+
+    .container__card {
+        width: 80%;
+    }
+}

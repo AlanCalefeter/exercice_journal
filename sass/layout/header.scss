@@ -1,0 +1,22 @@
+@use '../base/variable.scss' as *;
+
+header {
+    font-family: 'alfa';
+}
+
+header span {
+    background-color: black;
+    color: white;
+
+}
+
+.bob {
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+h2 {
+    background-color: $primary_color;
+    color: $secondary_color;
+}
